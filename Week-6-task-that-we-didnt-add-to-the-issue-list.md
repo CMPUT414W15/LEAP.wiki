@@ -11,6 +11,7 @@ Week 9 (Mar. 2 - Mar. 6) Tasks
 - Gather research of existing tools and solutions to parse and manipulate BVH files
 - Familiarize with basic functionality of LEAP API [ALL]
 - Asses different APIs and frameworks that can potentially be utilized for project [Karim]
+    The following are a list BVH parser that we researched and found useful.
     - Java
       - https://github.com/n1ckfg/BVHParser/blob/master/src/BvhParser.java
       - https://github.com/akjava/BVH-Motion-Creator/tree/master/src/com/akjava/gwt/bvhtools/client
